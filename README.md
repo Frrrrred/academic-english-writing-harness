@@ -7,7 +7,7 @@
 > $academic-english-writing-harness 请根据本项目材料写英文论文，以我指定的文体和编辑范围为准。让读者看清本文提出什么、依据是什么、结论适用于哪里。按这份材料选择章节，逐字保留我标记的段落。
 
 **从实验记录新写两章**
- 
+
 > $academic-english-writing-harness 请根据本项目的冷冻电镜图像处理记录、图表和参数表写英文 Methods 与 Results。说明数据如何划分、变换用于哪一步，以及分辨率指标的读法。用实际条件限定比较，把缺失且影响解释的信息列在稿外。
 
 **仅改现有 Results**
@@ -23,7 +23,7 @@
 - [写作入口](SKILL.md)给出整稿和局部任务的读法。
 - [从材料写出论证](references/from-material-to-argument.md)将四组英文初稿改到可以直接阅读，分别演示重排实验、选择个案、限定反证和接合多人综述。每组另给一项会改变写法的材料条件。
 - [论证与段落精修](references/argument-and-paragraphs.md)展示怎样从一句误读定位到具体改动，以及证据改变时如何保住仍然正确的文字。
-- [课程原件的独立摘编](references/course-evidence.md)保留十份材料的页码、可辨标记与适用条件。[版本对读](references/version-comparisons.md)单独处理有课堂评语的两组材料和三组发表前后摘要。
-- [写作工坊](references/worked-examples.md)与[两篇完整教学稿](references/whole-manuscript-trials.md)供想看长段落或整稿的人选读。例中事实用于演示写法。
+- [十类写作决策](references/writing-principles.md)按摘要、引言、讨论、体裁和投稿等问题说明具体写法。[五组版本比较](references/version-comparisons.md)说明信息顺序、限定语和证据条件怎样改变读者的判断。
+- [段落改写实例](references/worked-examples.md)提供英文前后稿；[两篇完整示例论文](references/manuscript-examples.md)展示如何从研究记录写出全文，以及数据更正后哪些章节需要同步修改。
 
-本目录是一份可独立安装和调用的技能包。调用名保持不变。
+本技能可独立安装。调用名为 `$academic-english-writing-harness`。

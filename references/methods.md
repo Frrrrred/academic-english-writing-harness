@@ -20,7 +20,7 @@
 | 基准或测量研究 | 先界定测试单位、任务、参照和指标，再说明不同实现经过哪个共同接口；在实验设置中交代尺度、停止条件或异常计费。 | 将同一数据的多个裁块、迭代或重复计时写成更多独立样本。 |
 | 实证用户研究 | 从招募/选择单位进入任务与分配，说明谁在何时接触哪个条件、何为一个观测、如何汇总，记明预定与事后分析。 | 把完成者中的用时写成所有受试者的用时；仅凭事后解释推断操作机制。 |
 
-公式前后的英文各要解决一个问题。教学例：*For each incoming packet, let d be its delay in milliseconds and m the estimate carried over from the previous packet. We update m only after reporting the current residual d − m, so the packet being scored cannot alter its own reference.* 这里的次序决定输出。若已有伪代码完整描述循环，正文讲初始化、顺序或例外为何影响解释，引用行号即可；若写复杂度，标明变量、最坏/均摊条件、是否计入预处理。记号的下标、转置、量纲和一次调用返回什么都应能回到定义。读者需要结构图时，先用一条路径引导看图；图与文字给的操作应可互相核对。
+公式前后的英文各要解决一个问题。例如，*For each incoming packet, let d be its delay in milliseconds and m the estimate carried over from the previous packet. We update m only after reporting the current residual d − m, so the packet being scored cannot alter its own reference.* 这里的次序决定输出。若已有伪代码完整描述循环，正文讲初始化、顺序或例外为何影响解释，引用行号即可；若写复杂度，标明变量、最坏/均摊条件、是否计入预处理。记号的下标、转置、量纲和一次调用返回什么都应能回到定义。读者需要结构图时，先用一条路径引导看图；图与文字给的操作应可互相核对。
 
 ## 将实验协议写在读者会查的地方
 
@@ -30,7 +30,7 @@
 
 ## 同一份材料，方法段怎样改
 
-原创教学记录：离线比较归档消息的两种检查方式。24 个文件，每个各运行两种方式；两者按文件中相同顺序、相同 16 条一组读取。旧版逐条检查；新版先算组内最小长度，若所有条目都至少 8 字节便跳过逐条长度检查，否则回到旧版的逐条检查。只计验证阶段，不计载入。记录含验证返回的错误 ID，不含峰值内存。这里比较的是两种实现的行为和验证耗时。
+**模拟研究记录。** 离线比较归档消息的两种检查方式。24 个文件，每个各运行两种方式；两者按文件中相同顺序、相同 16 条一组读取。旧版逐条检查；新版先算组内最小长度，若所有条目都至少 8 字节便跳过逐条长度检查，否则回到旧版的逐条检查。只计验证阶段，不计载入。记录含验证返回的错误 ID，不含峰值内存。这里比较的是两种实现的行为和验证耗时。
 
 **粗稿。** *We propose a fast group-based validation framework. Each file was processed, and its performance was evaluated against a baseline.*
 

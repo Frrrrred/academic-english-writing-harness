@@ -1,6 +1,6 @@
 # 怎样从材料里写出论证
 
-打开与你手中草稿相像的一节。先读给定事实和初稿，自己选一次怎么改，再读改稿。四例中的英文、记录、数值与试改均为原创教学设定。每节末尾指回课堂选段；英文例稿中的事实不能移入真实论文。
+本章从四类写作难题展开。每个示例给出可用事实、英文初稿和改稿，并说明新增或撤回哪一项证据会改变论证。示例中的研究记录和数值均为模拟设定。
 
 <a id="group"></a>
 
@@ -25,7 +25,7 @@
 
 **拿自己的材料改。** 给每项结果在稿外补半句“它回答了……”。拟好一组后，任选其中一项，写出它为什么归在这里、它能代表组内哪条判断、哪一项最可能成为例外。若找不到所有成员共同接受检验的问题，保留分述。分别试按对象、条件或竞争解释中的两种排法给段落拟首句。哪种能将首句写成有证据的判断，且段内反例仍然看得见，就选哪种。如果研究的主问题是两家车间的部署记录，按车间排列更便于追溯；如果只有 North 用夹具、West 用手持，应分报地点与操作的组合，地点和操作的影响仍待区分。保留一份清单也可能是正确决定，例如资源稿的贡献本来就是逐项可查的馆藏。
 
-**借课堂学的是怎么选轴。** DeepONet 发表版用显式与隐式算子组织实例，最后把应用集合收束到输入函数空间与泛化误差的问题；两处承担不同工作。截图没有给出 16 项的逐项分组，也没有说它们在同一指标上全部占优。LNO 的插值、外推、规模模拟也各有可支持的主张。把若干例子归到一个名称下面，仍须追问“合看后能回答什么”。[C03 六幅摘要截图](course-evidence.md#c03) · [五组版本对读](version-comparisons.md)
+**按研究问题确定比较维度。** DeepONet 发表版用显式与隐式算子组织实例，最后把应用集合收束到输入函数空间与泛化误差的问题；两处承担不同工作。摘要未给出 16 项应用的逐项归类，也未报告这些应用在同一指标上的逐项优势。LNO 的插值、外推、规模模拟也各有可支持的主张。把若干例子归到一个名称下面，仍须追问“合看后能回答什么”。[摘要版本的取舍](writing-principles.md#abstract-versions) · [五组版本对读](version-comparisons.md)
 
 <a id="case"></a>
 
@@ -43,7 +43,7 @@
 
 **改变一个前提再读一次。** 如果日志只给月份、不能把排练定位到周二，删除关于周二已判别的句子，留下两种解释和要找的见证。把“周二”换成另一条保存同样完好、恰好全天停用的记录：若选例理由原封不动，说明原句只说明稀有或易得，还没写出判别价值。若研究目标是考察该词有哪些历史用法，多个普通个案有助于描绘分布，无须每个个案都能裁决争议。若第三种用法也能解释周二的记载，把它摆进讨论，不把两种候选写成全部可能。
 
-课堂《书断》选段将不同传统中的用语、评判标准、个案和可得材料连在一起，提出解释问题；《延展心灵》先区分相邻立场，再交代新增立场改变了什么。上面的判别方法是从这些写法推演出的选材办法。[C07 p1–2](course-evidence.md#c07) · [引言的不同开场](argument-and-paragraphs.md#intro)
+围绕《书断》的研究将不同传统中的用语、评判标准、个案和可得材料连在一起，提出解释问题；《延展心灵》先区分相邻立场，再交代新增立场改变了什么。上面的判别方法是从这些写法推演出的选材办法。[引言的开场与收束](writing-principles.md#openings) · [引言的不同开场](argument-and-paragraphs.md#intro)
 
 <a id="counter"></a>
 
@@ -59,7 +59,7 @@
 
 这里可以直接用 *cannot*。只要行界认定可靠，一个行中实例就足以推翻“这五处符号**全部**标示本手稿此处的换行”。若抄手沿用了底本的行末符号，仍可能有另一层版面来源。四处恰落行末没有证明各自**确实**由换行造成，更没有证明余下的一个标志词法边界。若全文真正要检验的是“多数符号源于换行”，这个反例本身还不能推翻它。若对行界的判断来自重新排版的转录稿，撤回反驳，先找原版面。若有同一段文字的另一版且换了行，可以比较标记是否随行界移动；只有实际完成比较才写结果。
 
-**换一个话题时仍然用得上。** 对经验性解释要先还原它在给定条件下的预测。另设一台测量仪：作者提出的预热解释预期，无预热的首读与稳定后的读数相差至少三个刻度；两个独立批次都只差一个刻度。若参照稳定、仪器能可靠读出一个刻度，合适的措辞是 *The observed shifts were smaller than the warm-up account predicted in either batch. A smaller thermal contribution remains possible.* 读者知道哪一个预测遇到了困难，也知道原因尚未排尽。若读数的不确定度本身就有三个刻度，这个比较无法可靠区分预测，应退回描述所报告的读数。经验材料中的“较不相符”、逻辑反例中的“并非全部”以及“已有证据足以排除”需要不同的动词。安排下一段时先写哪个解释仍有生命力，再交代下一个比较的两端分别预期什么。若两种解释都预言相同结果，应把这个比较用于描述或复核，不称它能决定机制。[C08 p3–4 第3–6段](course-evidence.md#c08) · [讨论的谓语与证据](argument-and-paragraphs.md#discussion)
+**换一个话题时仍然用得上。** 对经验性解释要先还原它在给定条件下的预测。另设一台测量仪：作者提出的预热解释预期，无预热的首读与稳定后的读数相差至少三个刻度；两个独立批次都只差一个刻度。若参照稳定、仪器能可靠读出一个刻度，合适的措辞是 *The observed shifts were smaller than the warm-up account predicted in either batch. A smaller thermal contribution remains possible.* 读者知道哪一个预测遇到了困难，也知道原因尚未排尽。若读数的不确定度本身就有三个刻度，这个比较无法可靠区分预测，应退回描述所报告的读数。经验材料中的“较不相符”、逻辑反例中的“并非全部”以及“已有证据足以排除”需要不同的动词。安排下一段时先写哪个解释仍有生命力，再交代下一个比较的两端分别预期什么。若两种解释都预言相同结果，应把这个比较用于描述或复核，不称它能决定机制。[讨论与竞争解释](writing-principles.md#discussion) · [讨论的谓语与证据](argument-and-paragraphs.md#discussion)
 
 <a id="join"></a>
 
@@ -67,25 +67,25 @@
 
 设一篇综述问“馆藏图像的颜色校正能帮助人分辨颜料吗？”甲写成像，乙写人的识别。甲的来源用标准色卡比较校正前后的色差；乙的来源要求观察者对颜料照片作两两区分，**没有比较校正前后的表现**。两组来源没有共用图像。两位作者原拟的接缝如下。
 
-> **甲的末句**　Across the chart studies, correction reduced the reported colour differences from the reference patches.  
+> **甲的末句**　Across the chart studies, correction reduced the reported colour differences from the reference patches.
 > **乙的首句**　Furthermore, several groups have studied pigment discrimination.
 
-两个句子单独可成立，*Furthermore* 却让读者以为乙会证明甲的改善帮助人认出了颜料。编辑先把两句的结局写回页边：甲测的是图像与参照的距离；乙测的是人能否区分图像。后一种结局与全稿问题相关，却不是前一种结局的自然推论。把接缝改成一个确实需要下一节的问题，然后把覆盖不足写回综述判断。
+两个句子单独可成立，*Furthermore* 却让读者以为乙会证明甲的改善帮助人认出了颜料。先分别标明两项研究的结局：甲测的是图像与参照的距离；乙测的是人能否区分图像。后一种结局与全稿问题相关，却不是前一种结局的自然推论。把接缝改成一个确实需要下一节的问题，然后把覆盖不足写回综述判断。
 
-> **上一节结尾**　Correction brought the chart patches closer to their reference colours. Does that change make similar pigments easier for a viewer to distinguish?  
+> **上一节结尾**　Correction brought the chart patches closer to their reference colours. Does that change make similar pigments easier for a viewer to distinguish?
 > **下一节开头**　The observer studies measure discrimination directly. Viewers compared pairs of pigment photographs. None of these studies compared discrimination performance under corrected and uncorrected imaging conditions, so the effect of correction on discrimination remains open.
 
-这里能写 *None of these studies compared*，因为教学材料明确交代了研究设计。若手里只有没有披露此项信息的摘要，应写 *The available abstracts do not say whether discrimination performance was compared under corrected and uncorrected imaging conditions.* 若后来找到对同一图像集合制作校正和未校正版本、并报告两种条件下辨别表现差异的研究，就把相应结果放在两节交界处。观察者看过两种图像、两篇论文共用图像，都不能单独补上这个比较。
+这里能写 *None of these studies compared*，因为这里的模拟文献记录明确交代了研究设计。若手里只有没有披露此项信息的摘要，应写 *The available abstracts do not say whether discrimination performance was compared under corrected and uncorrected imaging conditions.* 若后来找到对同一图像集合制作校正和未校正版本、并报告两种条件下辨别表现差异的研究，就把相应结果放在两节交界处。观察者看过两种图像、两篇论文共用图像，都不能单独补上这个比较。
 
 **合稿时只读相邻两节的末句和首句。** 后一节继承了什么对象，改换了什么终点，回答前一节留下的哪一个问题？若两节用同一词而指向不同量，就给两个量分别命名；若几个团队的材料分别回答同一个问题，按问题合并段落；若第二节虽有趣却不能影响全稿判断，就移作背景或删去。若综述组织的是两条并行的学术传统，可以明确宣布并列，等各自的条件讲清再综合，毋须制造前后相承的因果故事。给共同作者校阅时，请各人用一句话写全篇的主要判断：如果答案彼此无关，应先定全文的问题，再统一措辞。
 
-课堂关于多人拼稿的提醒见 C09 p8；“文献围绕想法组织”及段与段的连接见 C06。上例的交界处编辑方法、英文和检查办法是维护者的迁移推演。[C09 p7–8](course-evidence.md#c09) · [C06 第⑥、⑨条](course-evidence.md#c06)
+多人共同撰写综述时，让前一节结尾提出的问题成为下一节的起点。检查新段首句是否沿用同一研究对象、终点及比较条件。参见[按共同问题组织论证](writing-principles.md#argument)与[综述的选材和范围](writing-principles.md#genres)。
 
 <a id="proxy"></a>
 
 ### 第二份记录是另一项结局，还是对这项测量的检验？
 
-把目标现象、代理记录、独立参照和实际重叠范围写在同一张草稿纸上。假设研究用书页扫描上的指痕估计哪些页被触碰过，第一场阅览另有独立观察员逐页记录，两份记录已按页核对；满意度问卷覆盖两场。原句 *Two independent measures validated use of the book* 把问卷也算成了验证。摘要可写 *We used fingerprints to identify pages that may have been handled. In the first session, the fingerprint record agreed with the observer on 18 of the 20 pages checked.* 讨论可接 *The aggregate count does not show how often fingerprints identified pages the observer saw being handled. The second session had no independent observations of handling.* 这里的 18/20 是配对的一致数。若观察员在 20 页中只见 2 页被触碰，一个把所有页都判为未触碰的办法也能得到同样的 18/20。因此要评价识别性能，还须按实际触碰状态分别核对；问卷另答读者怎样评价阅览。若观察员也只看指痕，独立参照这一条就消失。若根本没有配对结果，只能说收集了用于检查的记录。[C07 p5–6](course-evidence.md#c07)
+把目标现象、代理记录、独立参照和实际重叠范围写在同一张草稿纸上。假设研究用书页扫描上的指痕估计哪些页被触碰过，第一场阅览另有独立观察员逐页记录，两份记录已按页核对；满意度问卷覆盖两场。原句 *Two independent measures validated use of the book* 把问卷也算成了验证。摘要可写 *We used fingerprints to identify pages that may have been handled. In the first session, the fingerprint record agreed with the observer on 18 of the 20 pages checked.* 讨论可接 *The aggregate count does not show how often fingerprints identified pages the observer saw being handled. The second session had no independent observations of handling.* 这里的 18/20 是配对的一致数。若观察员在 20 页中只见 2 页被触碰，一个把所有页都判为未触碰的办法也能得到同样的 18/20。因此要评价识别性能，还须按实际触碰状态分别核对；问卷另答读者怎样评价阅览。若观察员也只看指痕，独立参照这一条就消失。若根本没有配对结果，只能说收集了用于检查的记录。[引言的开场与收束](writing-principles.md#openings)
 
 <a id="models"></a>
 
@@ -95,19 +95,19 @@
 
 > Both accounts predict the delay in an open channel. To distinguish them, we held channel length and the incoming tide fixed and changed the gate setting in a second model. Closing the gate increased the delay. Channel length alone therefore cannot account for the difference between the two settings in this model.
 
-固定长度的积极意义是排除了“第二条航道更长”这一特定解释；它无法排除模型中其他随闸门一起改变的过程。联系较早文献时，若开放航道研究原本只主张“同类开放航道中，长度可预测延迟”，新结果留下该命题，再指出跨闸门状态需要额外条件。若早先主张“任何状态下都只由长度决定”，反例才直接触及它。若两个设置未产生可区分的观测，就保留两种解释。模型、文献和本研究里的“延迟”要先对齐才能这样比较。[C08 p1、p2、p3 ¶3–5](course-evidence.md#c08)
+固定长度的积极意义是排除了“第二条航道更长”这一特定解释；它无法排除模型中其他随闸门一起改变的过程。联系较早文献时，若开放航道研究原本只主张“同类开放航道中，长度可预测延迟”，新结果留下该命题，再指出跨闸门状态需要额外条件。若早先主张“任何状态下都只由长度决定”，反例才直接触及它。若两个设置未产生可区分的观测，就保留两种解释。模型、文献和本研究里的“延迟”要先对齐才能这样比较。[讨论与竞争解释](writing-principles.md#discussion)
 
 <a id="classification"></a>
 
 ### 不确定归入哪一类，先逐类看结论
 
-假设无署名地图可能是甲厂或乙厂印制。甲厂的目录给 1870–1874，乙厂给 1873–1878。以 *The map dates to 1873–1874* 收束把两个可能区间错误地取了交集。可写 *Under either attribution, the map dates to 1870–1878. Identifying the printer would narrow that range.* 只有双方都能支持的断言可直接保留；可行日期为两区间的并集；在这里是 1870–1878。若两个区间分离，应保留中间空缺。后文若确有两家可区分的版记，可以说明何种证据能解决归属。若乙厂资料只注明“19 世纪”，共同结论也相应放宽；若两种归类共享的只是可测功能，就只保留该功能。候选类别未穷尽时，在句首写清 *Under either of the two proposed attributions*。[C08 p4 ¶8](course-evidence.md#c08)
+假设无署名地图可能是甲厂或乙厂印制。甲厂的目录给 1870–1874，乙厂给 1873–1878。以 *The map dates to 1873–1874* 收束把两个可能区间错误地取了交集。可写 *Under either attribution, the map dates to 1870–1878. Identifying the printer would narrow that range.* 只有双方都能支持的断言可直接保留；可行日期为两区间的并集；在这里是 1870–1878。若两个区间分离，应保留中间空缺。后文若确有两家可区分的版记，可以说明何种证据能解决归属。若乙厂资料只注明“19 世纪”，共同结论也相应放宽；若两种归类共享的只是可测功能，就只保留该功能。候选类别未穷尽时，在句首写清 *Under either of the two proposed attributions*。[讨论与竞争解释](writing-principles.md#discussion)
 
 <a id="case-answer"></a>
 
 ## 从材料已经给出的事实，写到读者现在能作的判断
 
-下面的例句是写作示范。课堂依据包括引言中“问题和贡献要相接”、讨论中“每项结论指回证据”，以及综述中按共同问题比较材料的做法。把它们用于新稿时，先读作者要回答的那个具体问题。有时一个带主语的直陈句就够了。[引言](course-evidence.md#c06) · [讨论](course-evidence.md#c08) · [综述](course-evidence.md#c09)
+回到作者要回答的具体问题。引言提出什么疑问，讨论就说明哪项证据足以回答它。几个来源共同支撑一个判断时，先分清每份材料贡献了哪一步。有时一个带明确主语的直陈句便已足够。
 
 ### 一般条件已经满足，就写出本例的答案
 

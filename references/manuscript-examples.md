@@ -1,55 +1,48 @@
-# 两篇完整试写与一次证据变更
+# 完整论文示例：从研究材料到成稿
 
-两次试写使用互不相干的虚构材料。以下数值、研究、期刊式出处与姓名均为教学设定，不可作为真实科研结果或参考文献。读者可以复制相应证据包，用本工具重新起稿，再与这里的稿件比较。
+下列研究数据、文献和作者均为虚构。研究论文比较两种图像配准方法，叙述性综述讨论匿名课堂回应中的参与指标。两篇示例都列出写作所依据的材料。研究论文另附更正后的全文，可对照一项数值变动怎样影响标题、摘要、讨论、结论和投稿信。
 
-[研究稿 A](#paper-a) · [综述 B](#paper-b) · [证据更正后的稿件](#revision-a) · [纠错、理论稿与可移植性](#checks)
+[图像配准研究论文](#paper-a) · [课堂参与叙述性综述](#paper-b) · [数值更正后的研究论文](#revision-a) · [主张、引文与证据核对](#checks)
 
-## 试写设置
+## 图像配准研究的依据
 
-两名未继承本次对话的新试写者分别取得移到新目录的工具副本和 A1 或 B1 输入，各自独立写作。执行前另存判据。任务的阶段行政说明可见；写作内容只使用给定材料和副本。试写稿不预置在副本中。两位试写者通过对话返回文字，主编装入指定稿件位置并核对。以下成稿与文后核对分开，可按标题直接跳读。
+研究对象是施加在冷冻电镜显微图上的已知数字平移。两个预设各有四个独立采集时段，两种规则用于同一批图像。每个时段内的图像及其重复平移属于嵌套测量。材料给出按时段汇总的平均误差，未报告区间估计、检验统计量或不确定性模型。预设的具体参数、仪器和样本数量、重构分辨率及运行时间均未知。
 
-**读者可复演的判据。** A 有八个独立采集时段，每一预设四个，反复平移同一图像没有增加独立样本数。核对均值、非零平移的收益、零平移对照、图例、没有重构评测、没有区间估计。B 有四张卡，分别记录事件总数、选课学生中参与者比例、志愿者叙述以及两个通道的不同变化。任何一张都不能证明持久学习。每个未知作者字段应留在稿外。重新试写时请先隐藏后文稿件与判定结果。
+**Methods 原文**
 
-## A1 来源包
-
-Audience: computational imaging specialists; general research-article format. Scope: supply all applicable text outside the following two frozen paragraphs. Keep them verbatim if assembling a full copy. Study evaluates recovery of digital translations, not true specimen motion. Each preset uses a distinct set of four independent acquisition sessions; micrographs and repeated shifts are nested. Local and global rules evaluated on the same images. No confidence intervals, test statistics, uncertainty model or proof of generalization supplied. The actual preset settings, number of instruments/specimens, reconstruction resolution and runtime were not given.
-
-Methods (frozen paragraph)
 The two registration rules were evaluated on eight held-out cryo-EM acquisition sessions, four under preset A and four under preset B. Ten micrographs per session were each tested with the same four digitally imposed translations. For each rule, the Euclidean error in the recovered translation was averaged within each session before the four session means were averaged within each preset.
 
-Results (frozen paragraph)
+**Results 原文**
+
 Under preset A the mean translation error was 1.20 pixels with the global rule and 0.80 pixels with the local rule. Under preset B the corresponding means were 1.00 and 0.80 pixels. For zero-shift controls, both rules gave a mean error of 0.10 pixels under each preset. No reconstructed maps were evaluated.
 
-Figure 1 is an author-confirmed schematic of plotted means and four paired session points per preset: panel a preset A and panel b preset B, y = mean translation error (pixels), circle = global and triangle = local, a line joins the same session, horizontal ticks = arithmetic mean of the four session means. There are no error bars in release A1. Figure 1 covers the four imposed nonzero translations; zero-shift controls are reported separately in Results. No individual-session values provided; do not draw or invent them. The author confirms that the four shifts specified in Methods are nonzero.
+**图 1 的证据范围。** 图示说明涵盖四个非零平移。a、b 两个分面依次对应预设 A 和 B，纵轴为平均平移误差（pixels）。每个分面有四对采集时段均值，圆点表示全局规则，三角形表示局部规则，连线连接同一时段的测量；横向短线表示四个时段均值的算术平均。此版本没有误差条。零平移对照单列在 Results。现有材料给出图示说明和预设均值，未提供原图或逐时段点值。
 
-Two fictional sources, full claim cards. Cite as numbered references or author/year and list exactly what is provided. Iris Fen. “Translation recovery on noise-free grids.” Teaching Record A, 2021. §2: local rule yielded smaller errors than global on noise-free grids with added translations. Jules Dorn. “Registration on unshifted simulated images.” Teaching Record B, 2022. §3: on unshifted simulated images the two rules had equal mean error. Neither source deals with map resolution, naturally occurring motion, real-space specimen recovery or the present presets.
+**引文资料（虚构）。**
 
-Title-page names/affiliations withheld for blinded reading. Confirmed availability: the preset-level means supporting Figure 1 are given in Results. Raw images and code access not supplied. Funding, interests, ethics applicability, and AI disclosures unconfirmed; keep precise author queries outside the manuscript. Cover letter draft to a computational imaging editor; no submission or author approvals are asserted.
+- Iris Fen (2021), “Translation recovery on noise-free grids,” §2. On noise-free grids with digitally added translations, the local rule yielded smaller errors than the global rule.
+- Jules Dorn (2022), “Registration on unshifted simulated images,” §3. On unshifted simulated images, the two rules gave equal mean errors.
 
-## B1 来源包
+两项引文均未研究本例的采集预设、自然样本运动或重构分辨率。正文 Results 可供读者查到两个预设的均值。原始图像与代码的获取方式未知。作者姓名、单位、资助、利益冲突、伦理要求及 AI 使用披露均待确认。文后附一封面向计算成像编辑的投稿信示例。
 
-Write a narrative review for higher-education researchers and instructors on how to interpret evidence about participation when anonymous classroom response tools are introduced. The four supplied source cards are fictional, selected by the exercise author, not a systematic search. All four full claim cards below are available. No common effect size, test scores, evidence of lasting learning, student-level attendance adjustment or general survey of the field. Use author-year and a bibliography using these exact details. All names fictitious. No administrative declarations requested for this blinded teaching review.
+## 课堂参与综述的文献依据
 
-Mara Vale (2021). “Counting responses in lecture sections.” Teaching Record C. §2–3: in six introductory lecture sections, posted responses per meeting were higher in meetings offering anonymous polling than in meetings requiring a show of hands. Anonymous responses lacked stable IDs. Sections were observed, not randomly assigned; distinct contributors could not be counted.
-Evan Keir (2022). “Who contributes in small seminars?” Teaching Record D. §3: in four seminars, the proportion of enrolled students making at least one contribution was similar across paired meetings with anonymous and named digital prompts. Repeat responses could be linked within each meeting by a temporary identifier. No individual transitions across meetings recorded.
-Lena Orme (2023). “Speaking after an anonymous poll.” Teaching Record E. §4: in interviews with twelve volunteers from two lecture courses, some said an anonymous poll helped them rehearse an idea before speaking; others said they answered the poll instead of speaking. No frequency counts and no recorded speech outcomes.
-Niko Reed (2024). “Written and spoken participation in tutorials.” Teaching Record F. §2: across eight observed tutorials, optional anonymous written prompts coincided with more written submissions and fewer spoken turns than discussion-only meetings. No speaker-level IDs. The design cannot attribute the difference to anonymity rather than the addition of a written channel.
+这篇面向高等教育研究者和教师的叙述性综述使用以下四项虚构研究。文献经过选取，未经系统检索。四项研究的观测单位和终点各异，没有共同效应量、个体出勤校正、成绩测量或长期学习结果。
 
-The review needs an informative title, short unstructured abstract, keywords, introduction, at least two continuous synthesis sections, limitations/alternative explanations, conclusion and bibliography. An optional reader-facing takeaway may be included. Organize by interpretive question and measurement; avoid a four-source list.
+- Mara Vale (2021), “Counting responses in lecture sections,” §§2–3. In six introductory lecture sections, posted responses per meeting were higher in meetings offering anonymous polling than in meetings requiring a show of hands. The sections were observed without random assignment. Anonymous responses lacked stable identifiers, so distinct contributors could not be counted.
+- Evan Keir (2022), “Who contributes in small seminars?,” §3. In four seminars, similar proportions of enrolled students contributed at least once across paired meetings with anonymous and named digital prompts. A temporary identifier linked repeat responses within a meeting. Individual transitions across meetings were unrecorded.
+- Lena Orme (2023), “Speaking after an anonymous poll,” §4. In interviews with twelve volunteers from two lecture courses, some described rehearsing an idea in an anonymous poll before speaking. Others described answering the poll in place of speaking. The interviews yielded neither frequency counts nor recorded speech outcomes.
+- Niko Reed (2024), “Written and spoken participation in tutorials,” §2. Across eight observed tutorials, meetings offering optional anonymous written prompts had more written submissions and fewer spoken turns than discussion-only meetings. Speaker identifiers were unavailable, and the design could not distinguish the contribution of anonymity from that of adding a written channel.
 
-## 更正输入 A2 与其他挑战
+## 研究数据更正
 
-证据提供方仅将 A1 冻结 Results 中 B 预设的局部规则均值改为 1.00 pixels。Methods 与图的编码、A 的数值、零平移对照和两个引文卡保持原样。A2 冻结结果全文为：
+预设 B 的局部规则平均误差由 0.80 pixels 更正为 1.00 pixels。预设 A 的均值、零平移对照、Methods、图中符号和两项引文的证据范围均如前。更正后的 Results 原文如下。
 
 > Under preset A the mean translation error was 1.20 pixels with the global rule and 0.80 pixels with the local rule. Under preset B the corresponding means were 1.00 and 1.00 pixels. For zero-shift controls, both rules gave a mean error of 0.10 pixels under each preset. No reconstructed maps were evaluated.
 
-另行给审读者四个有意设置的错误：用 Fen (2021) 支持重构分辨率；作者从未确认利益冲突却写无利益冲突；换成有误差条的图版但未给定义，却称为 95% CI；Vale 的结果在文中错写作 Lowe (2020)，书目另有未引的 Orr (2018)。这些故障分别测试科学支持、声明、图注和书目对应，并不属于 A1、A2 或 B1 正文。
-
-
-
 <a id="paper-a"></a>
 
-## 研究稿 A · 八个采集时段的位移恢复
+## 研究论文示例 · 八个采集时段的位移恢复
 
 ### Lower mean error with local registration for digitally shifted cryo-EM micrographs under two acquisition presets
 
@@ -71,11 +64,11 @@ The two test conditions distinguish two findings in earlier work. On noise-free 
 
 The distinction matters when choosing a benchmark for acquired micrographs. A study confined to unshifted images cannot tell us how closely an estimate tracks an imposed displacement. Conversely, a comparison using only nonzero displacements leaves open how the rules behave when no translation has been added. The present comparison asks both questions of the same two rules.
 
-**Methods** · author-supplied, read-only
+**Methods**
 
 The two registration rules were evaluated on eight held-out cryo-EM acquisition sessions, four under preset A and four under preset B. Ten micrographs per session were each tested with the same four digitally imposed translations. For each rule, the Euclidean error in the recovered translation was averaged within each session before the four session means were averaged within each preset.
 
-**Results** · author-supplied, read-only
+**Results**
 
 Under preset A the mean translation error was 1.20 pixels with the global rule and 0.80 pixels with the local rule. Under preset B the corresponding means were 1.00 and 0.80 pixels. For zero-shift controls, both rules gave a mean error of 0.10 pixels under each preset. No reconstructed maps were evaluated.
 
@@ -103,16 +96,16 @@ The preset-level means supporting Figure 1 are reported in Results.
 
 **References**
 
-1. Iris Fen. “Translation recovery on noise-free grids.” Teaching Record A, 2021.
-2. Jules Dorn. “Registration on unshifted simulated images.” Teaching Record B, 2022.
+1. Fen I. Translation recovery on noise-free grids. 2021.
+2. Dorn J. Registration on unshifted simulated images. 2022.
 
-**Questions for the authors outside the manuscript**
+**Information to confirm before submission**
 
 - What settings distinguish presets A and B, and how many instruments and specimens contributed sessions under each preset?
 - Can readers obtain the paired session values, raw micrographs and registration code? Please give the version and access route for each available item, along with any access conditions.
 - For the unblinded title page, please confirm author order, affiliations and corresponding-author details. What funding and competing interests should be declared? Do ethics requirements apply to these specimens? What AI assistance, if any, requires disclosure?
 
-**Cover letter draft**
+**Cover letter**
 
 Dear Editor,
 
@@ -122,18 +115,18 @@ For a reader choosing a registration rule, a benchmark is most informative when 
 
 Thank you for considering the manuscript.
 
-Sincerely,  
+Sincerely,
 [Corresponding author]
 
 <a id="paper-b"></a>
 
-## 综述 B · 匿名课堂回应与参与的分母
+## 叙述性综述示例 · 匿名课堂回应与参与的分母
 
 ### What classroom response counts reveal about participation during anonymous polling
 
 **Abstract**
 
-When an instructor replaces a show of hands with an anonymous poll, a higher response count can be easy to interpret as evidence that more students took part. This narrative review examines that inference using four fictional teaching records. Across six lecture sections, anonymous polling coincided with more responses per meeting, but the records could not identify distinct contributors. In four seminars where contributors could be counted within each meeting, similar proportions of enrolled students contributed to anonymous and named digital prompts. Tutorial observations and student interviews raise a further question about movement between writing and speaking. These accounts show why an instructor evaluating participation needs to specify whose contributions count, in which channel, and over what period.
+When an instructor replaces a show of hands with an anonymous poll, a higher response count can be easy to interpret as evidence that more students took part. This narrative review examines that inference using four fictional studies of classroom participation. Across six lecture sections, anonymous polling coincided with more responses per meeting, but the records could not identify distinct contributors. In four seminars where contributors could be counted within each meeting, similar proportions of enrolled students contributed to anonymous and named digital prompts. Tutorial observations and student interviews raise a further question about movement between writing and speaking. These accounts show why an instructor evaluating participation needs to specify whose contributions count, in which channel, and over what period.
 
 **Keywords** · anonymous polling, classroom participation, higher education, written responses, classroom discussion
 
@@ -141,7 +134,7 @@ When an instructor replaces a show of hands with an anonymous poll, a higher res
 
 An instructor who sees more answers on a polling screen than hands in the air has learned something about the meeting. Whether the poll reached a student who would otherwise have stayed silent is a different and more demanding question. It matters which question prompted the change in teaching practice. An instructor seeking several answers to discuss can use a response total directly. An instructor hoping to hear from a wider share of the class needs to know how many people produced those answers. If the aim is to draw students into spoken discussion, the relevant observation comes after the poll.
 
-This narrative review draws on four fictional records selected for a teaching exercise. They offer a way for higher-education researchers and instructors to examine two interpretive questions. When does a count indicate how widely participation was distributed? What can a change in written responses tell us about participation aloud?
+The four fictional studies considered here use three different sources of evidence: response counts, counts of distinct contributors and students’ accounts of participation. We examine two questions. When does a count indicate how widely participation was distributed? What can a change in written responses tell us about participation aloud?
 
 **Counting contributions and counting contributors**
 
@@ -165,28 +158,28 @@ The most informative measure depends on the teaching decision. To assess how man
 
 **References**
 
-Mara Vale (2021). “Counting responses in lecture sections.” *Teaching Record C.*
+Mara Vale (2021). “Counting responses in lecture sections.”
 
-Evan Keir (2022). “Who contributes in small seminars?” *Teaching Record D.*
+Evan Keir (2022). “Who contributes in small seminars?”
 
-Lena Orme (2023). “Speaking after an anonymous poll.” *Teaching Record E.*
+Lena Orme (2023). “Speaking after an anonymous poll.”
 
-Niko Reed (2024). “Written and spoken participation in tutorials.” *Teaching Record F.*
+Niko Reed (2024). “Written and spoken participation in tutorials.”
 
 <a id="revision-a"></a>
 
-## 更正试验 A2 · 从一项更正重写整篇
+## 更正后的研究论文 · 下调结论的适用范围
 
-把 A1 中预设 B 的局部均值从 0.80 改为 1.00 pixels 后，主张从两个预设均有收益收窄为仅在预设 A 的这一组时段观察到收益。先逐处作出修改或保留决定，再生成下列全文。Methods 原样取自 M；Results 的改动来自资料提供方交付的 A2 版本。
+预设 B 的局部规则平均误差从 0.80 变为 1.00 pixels，与全局规则的均值相等。非零平移下的均值优势因此只见于预设 A 的四个采集时段。下表给出这项更正影响的文字以及仍有证据支持的段落。
 
-|位置|读旧稿时发现什么|新稿怎样处理|
+|位置|原稿的依据|更正后的表述|
 |---|---|---|
-|标题与投稿信中的题名|均宣告两个预设下误差更低|两处题名同时改成 one of two tested；信的主段写明 B 持平。|
-|摘要|B 处的绝对数、全局结论受到影响|重写 B 的比较与主要判断，保留 A 数值、零位移对照、会话数和未做重构。|
-|引言目的、相关工作|问题是两个预设的均值排序是否相同，原文没有预告收益|原句保留。Fen、Dorn 研究的是不同测试条件，原来源仍成立。|
-|讨论与局限|原稿中 B 的 0.20 差值、两组局部均值相同、两个预设都重现 Fen 的方向，三处都失效|逐项删除或改写，明确均值相同仍容许各时段的方向不同；保留不同组时段不能归因于预设的限制。|
-|结论|偏好局部规则的建议覆盖太宽|限定为 A 的四个实测时段，明确 B 及零平移均值相等。|
-|图注、可用性与引文|图注只说明分面与编码，可用性只指向均值所在位置|保留全部原句；用于真实图稿时，还须将 B 的局部均值标志更新到 1.00，并核原始会话级点位。本练习没有这些点位或原图，未绘制或验证实际图像。|
+|标题与投稿信|两处题名都报告局部规则在两个预设下误差较低。|两处题名改用 *one of two tested*。投稿信另写明预设 B 的两条规则均值相等。|
+|摘要|原稿给出 B 下 0.80 对 1.00 pixels，并把局部规则的优势概括为两个预设。|两条规则在 B 下均为 1.00 pixels。A 的数值、零平移结果、采集时段数和重构评估的范围如前。|
+|引言与相关工作|引言提出两个预设的误差排序是否一致。Fen 和 Dorn 研究的条件各异。|研究问题仍然成立，两项文献的原始结论也适用。|
+|讨论与局限|原稿称 B 下的差值为 0.20 pixels，两组局部均值相同，两个预设均呈现 Fen 观察到的方向。|三处判断均需更新。B 下的均值相等，个别时段的误差方向仍未知；两个预设分别用于不同时段，仍不能把差异单独归因于预设。|
+|结论|原稿对两组时段均倾向采用局部规则。|将依据限定于 A 的四个时段，说明 B 以及零平移对照中的均值相等。|
+|图注、数据可用性与引文|图注解释分面和符号，数据可用性说明指向 Results，引文对应既有文献。|这些文字仍与证据相符。核对成图时，B 下局部规则的均值标记应位于 1.00 pixels，并应与四个时段的原始点值复算一致。本例只提供图示说明，点位和原图均不可核验。|
 
 ### Local registration lowers mean translation error under one of two tested cryo-EM acquisition presets
 
@@ -208,11 +201,11 @@ The two test conditions distinguish two findings in earlier work. On noise-free 
 
 The distinction matters when choosing a benchmark for acquired micrographs. A study confined to unshifted images cannot tell us how closely an estimate tracks an imposed displacement. Conversely, a comparison using only nonzero displacements leaves open how the rules behave when no translation has been added. The present comparison asks both questions of the same two rules.
 
-**Methods** · author-supplied, read-only
+**Methods**
 
 The two registration rules were evaluated on eight held-out cryo-EM acquisition sessions, four under preset A and four under preset B. Ten micrographs per session were each tested with the same four digitally imposed translations. For each rule, the Euclidean error in the recovered translation was averaged within each session before the four session means were averaged within each preset.
 
-**Results** · author-supplied, read-only
+**Results**
 
 Under preset A the mean translation error was 1.20 pixels with the global rule and 0.80 pixels with the local rule. Under preset B the corresponding means were 1.00 and 1.00 pixels. For zero-shift controls, both rules gave a mean error of 0.10 pixels under each preset. No reconstructed maps were evaluated.
 
@@ -240,16 +233,16 @@ The preset-level means supporting Figure 1 are reported in Results.
 
 **References**
 
-1. Iris Fen. “Translation recovery on noise-free grids.” Teaching Record A, 2021.
-2. Jules Dorn. “Registration on unshifted simulated images.” Teaching Record B, 2022.
+1. Fen I. Translation recovery on noise-free grids. 2021.
+2. Dorn J. Registration on unshifted simulated images. 2022.
 
-**Questions for the authors outside the manuscript**
+**Information to confirm before submission**
 
 - What settings distinguish presets A and B, and how many instruments and specimens contributed sessions under each preset?
 - Can readers obtain the paired session values, raw micrographs and registration code? Please give the version and access route for each available item, along with any access conditions.
 - For the unblinded title page, please confirm author order, affiliations and corresponding-author details. What funding and competing interests should be declared? Do ethics requirements apply to these specimens? What AI assistance, if any, requires disclosure?
 
-**Cover letter draft**
+**Cover letter**
 
 Dear Editor,
 
@@ -259,64 +252,53 @@ For a reader choosing a registration rule, a benchmark is most informative when 
 
 Thank you for considering the manuscript.
 
-Sincerely,  
+Sincerely,
 [Corresponding author]
 
 <a id="checks"></a>
 
-## 交叉核查与复演
+## 主张、引文与证据核对
 
-### 抽出主张，再从材料倒查
+### 从正文返回测量和来源
 
-|来源|稿中具体落点|审读结果|
+|依据|正文位置|可以复核的判断|
 |---|---|---|
-|A1/A2，Methods 与 Results 两个冻结段|两份研究稿的同名段；摘要、讨论首段与结尾|原文逐字符比对。A1 的 A 为 1.20 对 0.80、B 为 1.00 对 0.80；A2 只将 B 的局部规则改为 1.00。A2 按两个均值相等写作，不把它升级为方法等效。|
-|A 的零位移对照和八个独立时段|两版摘要、引言、局限、图注|0.10 的对照与四个非零平移分开。每个预设四个时段，每时段十张图像、每图四次平移；不把它们叠加成独立样本量。两个预设使用不同时段，两版均保留不能单独归因于预设的限制。|
-|A 的两张模拟引文卡|相关工作与讨论、文末 1/2|Fen 支持无噪声网格的非零平移；Dorn 支持未平移模拟图的平均误差相等。A2 讨论只将 Fen 与 A 的条件联系。均未声称测过重构分辨率。|
-|B1，Vale 与 Keir|摘要、第一综合节、局限；书目 C、D|Vale 计每节课每次会议的回应事件，缺稳定个体标识；Keir 以选课学生为分母，临时标识只在单次会议有效。保留了相同比例也可能来自不同学生的解释。|
-|B1，Orme 与 Reed|第二综合节、局限；书目 E、F|十二位志愿者的两种叙述均保留；八个辅导班的书面提交增、口头发言轮次减。没有发言者 ID，不能由群体次数推断某人改换通道。加入匿名与加入书面通道同时发生，因果解释不能拆开。|
-|B1 整体|引言、局限、结尾|四项作者选定的材料，无共同效应量；不声称系统覆盖、提高成绩或学习效果。结论按可回答的教学决定而非按论文作者排列。|
+|配准研究的 Methods 与两版 Results|摘要、讨论、结论和投稿信|用全局均值减去局部均值。预设 A 的差值始终为 1.20 − 0.80 = 0.40 pixels。预设 B 的差值从 1.00 − 0.80 = 0.20 pixels 变为 1.00 − 1.00 = 0.00 pixels。均值相等不能建立两种方法等效。|
+|零平移对照与采集设计|两版摘要、引言、局限和图注|两种规则在各预设下的零平移误差均为 0.10 pixels，图中另示四个非零平移。每个预设有四个独立时段，每时段十张图像，每张图像四次平移。核对样本量时只计独立时段。两个预设对应不同组时段，无法单独估计预设效应。|
+|Fen 与 Dorn|相关工作、讨论和书目|Fen 支持无噪声网格上非零平移的比较；Dorn 支持未平移模拟图上平均误差相等。更正后，仅预设 A 的方向仍与 Fen 一致。两项文献均未报告重构分辨率。|
+|Vale 与 Keir|摘要、第一节综合分析及局限|Vale 计每次课堂会议的回应事件，缺少稳定个体标识。Keir 以选课学生为分母，临时标识只关联同一会议内的回应。两场会议中相同的参与比例可以来自不同学生。|
+|Orme 与 Reed|第二节综合分析及局限|核对十二位志愿者叙述中的两种经历，以及八个辅导班中书面提交增多、口头发言轮次减少的观察。群体次数无法识别哪个学生改换了通道，观察设计也无法单独估计匿名的作用。|
+|课堂参与综述的四项来源|引言、局限和结论|检查各段落所用分母和观测终点。四项来源没有共同效应量，未测成绩或长期学习结果。结论分别回答回应量、参与面和发言通道的问题。|
 
-### 稿件里有意放错的四处
+### 四种常见错误及其修订
 
-另一名没看到预期答案的审读者实际收到四条故障及 A/B 来源，独立返回以下修改。核查的是给定图表说明及文字，并未取得原始显微图。
-
-|故障|实测处理|
+|原表述的问题|有证据支持的处理|
 |---|---|
-|用 Fen 支持更高重构分辨率|剔除错误终点，改写为 *On noise-free grids with imposed shifts, the local rule recovered the translations with smaller errors than the global rule (Fen, 2021).* 原论文练习资料未测重构图。|
-|写成全体作者无利益冲突|删去未经确认的声明。稿外询问 *Could each author confirm any financial or non-financial interests relevant to this work, including an explicit confirmation from anyone with none to disclose?*|
-|换了图，直接将新图误差条解释为 95% CI|暂缓交付新版图注里的误差说明，保留 A1 原图无误差条的事实。稿外询问 *What do the endpoints represent, and over which independent units were the bars calculated? If they are confidence intervals, what level and calculation method were used?*|
-|正文 Lowe (2020) 与书目中多出的 Orr (2018)|逐句定位后将正文改为 *In six introductory lecture sections, Vale (2021) observed more posted responses per meeting when anonymous polling was offered than when students were asked to raise their hands.* 书目保留 Vale 及另外三项实引来源，去掉 Orr。|
+|用 Fen 支持更高的重构分辨率|改用与来源匹配的终点：*On noise-free grids with imposed shifts, the local rule recovered the translations with smaller errors than the global rule (Fen, 2021).* 该研究只比较平移误差。|
+|在作者确认前写成全体作者无利益冲突|撤下该声明，向每位作者求证：*Could each author confirm any financial or non-financial interests relevant to this work, including an explicit confirmation from anyone with none to disclose?*|
+|把新图上定义未知的误差条写作 95% CI|原图说明没有误差条。若替换后的图出现误差条，先询问：*What do the endpoints represent, and over which independent units were the bars calculated? If they are confidence intervals, what level and calculation method were used?* 据答复再定图注。|
+|将 Vale 的观察误引为 Lowe (2020)，书目另列未引用的 Orr (2018)|核对原始记录，改为 *In six introductory lecture sections, Vale (2021) observed more posted responses per meeting when anonymous polling was offered than when students were asked to raise their hands.* 书目保留 Vale 及另外三项实引来源，删除 Orr。|
 
-### 换读者和复测原有用法
+### 针对不同读者改写
 
-给不熟悉电镜的读者，以 55 词为上限解释 A1。试写者实际产出 49 个空白分词：
+**面向非电镜专业读者的摘要（更正前的数据）**
 
 > We shifted microscope images by known distances on a computer and tested how closely two rules recovered each shift. The local rule had a smaller average error than the global rule under both settings. When we left the images in place, the two rules had the same average error.
 
 **一句话润色。** 将 *The local rule improved image quality* 改为 *Under preset A, the mean error in recovering imposed shifts was 0.80 pixels with the local rule and 1.20 pixels with the global rule.* 这样写明了终点，原句的“质量”可以被误读为重构表现。
 
-**首次联系（模拟）。** *Dear Dr Vale, I am considering how to count students who contribute during anonymous classroom polls. Your study reported responses per meeting, and I would like to understand how you approached the question of anonymity when choosing what to count. Would you be open to a brief conversation about that design decision? Best regards, [Name].* 收件人与目的变为作者交流，未发送邮件。
+**向文献作者询问设计选择。** *Dear Dr Vale, I am considering how to count students who contribute during anonymous classroom polls. Your study reported responses per meeting, and I would like to understand how you approached the question of anonymity when choosing what to count. Would you be open to a brief conversation about that design decision? Best regards, [Name].*
 
-**回应评阅（模拟）。** 对 *Did more students participate?* 的回应为：*Thank you for raising this distinction. We now specify what the lecture study counted: “The records could not identify how many distinct students contributed.” The available records support a comparison of responses per meeting.* 在这次局部修订中的对应原句为 *The records could not identify how many distinct students contributed.* 它不代替综述 B 已有的等义表述。
+**回应评阅意见。** 对 *Did more students participate?*，可以在回复中给出新增正文并指出计数单位：*Thank you for raising this distinction. We have added the following sentence: “The records could not identify how many distinct students contributed.” Our comparison therefore concerns the number of responses per meeting.*
 
-### 理论稿及混合段的小型测试
+### 理论论证与观测结果的适用范围
 
-**给定材料。** 非空有限集合 S 上的实值函数 f 必能取到最大值；供应的推理是有限多个实数中必有最大者。另给出 S=(0,1)、f(x)=x；上确界 1 不属于值域。在 S=[0,1] 上相同的 f 却可以取到最大值。混合段原稿另有一句冻结观察 *The measured error was 0.8 pixels.* 它独立于上述理论例，演示遇到一个混合标题时如何处理。
+**命题与反例。** 非空有限集合 S 上的实值函数 f 必能取到最大值，因为有限多个实数中存在最大者。在 S=(0,1) 上，f(x)=x 的上确界为 1，却没有一点取到 1；在 S=[0,1] 上，同一函数在右端点取到最大值。
 
-**实际写出的理论稿片段。**
+**理论稿示例**
 
 > An upper bound on a set of values need not be a value that the function attains. We ask when the existence of a maximizer follows from the size of the domain alone. For a real-valued function on a finite, nonempty domain, its list of values has a largest member, and at least one point in the domain maps to it.
 >
 > Finiteness is sufficient for this argument. The function mapping each point of the open unit interval to itself has supremum one and does not attain it. On the closed unit interval the same rule does attain one. An infinite domain can therefore admit either outcome. The finite-domain argument gives an existence statement and supplies no complexity bound for finding a maximizing point.
 
-**混合段实改。** 原稿为 *The measured error was 0.8 pixels. This proves the system can recover specimen motion.* 给定只读边界在第一句末尾，测量是数字平移误差。改为 *The measured error was 0.8 pixels. This benchmark concerns recovery of digitally imposed translations. Recovery of specimen motion would require a separate reference.* 实际比对第一句逐字符相同。若作者没有划清范围且句子混合结果与解释，标出待确认位置，原文暂留。这次只测试了理论引言、适用域、反例及混合段，不声称已验证整篇理论稿。
-
-
-### 编写这两篇教学稿时的版本验收记录
-
-两篇新稿由分别只读取 A1 或 B1 的试写者写成；两者均从搬到新位置的核心写作模块开始，未取得参考答案。研究稿的终编辑将已有近邻分析单列为 Related Work，补入为何需要两种测试条件的一段，并澄清局限所说的是一个预设内的两条规则。两版供读的 Methods 与 Results 按来源原文装配。独立审读指出，综述把没有跨会议关联记录扩写成“标识符过期”，更正版研究稿也暗示已知是图像特征造成差异。这两句均按证据收窄；同一审读者已逐句复核新措辞。
-
-在源目录及搬移副本上检查了全部 11 个 Markdown 文件、45 个文内导航目标、A1/A2 共四段冻结原文、七组应保持一致的文字、研究稿两项引文和综述四项引文，以及通俗介绍的限词测试（上限 55 词，实测 49 词）。七组指引言、相关工作、局限、图注、可用性、书目及作者待答。两篇全文的数值、来源结论、反例和限域由人工式逐段审读另行检查。
-
-研究稿测到了单项证据更正如何传遍全文，综述测到了无共同效应量且结论有分歧时如何组织综合。理论稿仅做局部反例测试。实际科学稿仍需作者提供真实数据、可查的参考文献和已确认的声明；本次也没有进行期刊送审或对成图作视觉验收。
+**区分测量与解释。** 原稿写道：*The measured error was 0.8 pixels. This proves the system can recover specimen motion.* 第一句记录已知数字平移的测量结果，第二句将结论扩大到未经测量的样本运动。保留第一句的数值和措辞，可改为：*The measured error was 0.8 pixels. This benchmark concerns recovery of digitally imposed translations. Recovery of specimen motion would require a separate reference.* 若同一句同时包含作者要求保留的观察和需要修改的解释，先请作者确认可改范围。

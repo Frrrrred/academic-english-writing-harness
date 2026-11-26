@@ -1,6 +1,6 @@
-# 英文写作工坊：从手里的事实写到稿件
+# 英文学术写作的段落改写实例
 
-以下数据、稿件与收件情境均为原创练习。可以先遮住改稿，依据事实写一遍，再比较如何安排信息和限定结论。[写作决策](writing-decisions.md)说明各项修改何时值得做。
+以下实例使用模拟数据和通信情境。每项改写均给出原句、依据与适用条件。[写作决策](writing-decisions.md)可用于判断哪些地方值得修改。
 
 ## 一　冷冻电镜颗粒挑选：同一结果写进三个位置
 
@@ -26,7 +26,7 @@
 
 把观测写实，将两个推断分别落到重构和跨批次适用性上。人工标注也是有范围的参考，不能在修订中悄然升级为无误的真值。
 
-**判断依据。** 课堂 C02 的色块提醒作者解释数值对应的物理量；C07 早课例区分测量与推断；C08 区分解释和外推。写作技能要求跨段维持同一核心问题，润色技能要求校对量值和单位。原创试验是用同一组事实写三个位置，再把两个指标译成各自的分母。
+**判断依据。** 摘要、结果与图注可以采用不同的信息密度，但三处必须回答同一研究问题。把两个指标分别还原到各自的测量对象与分母，再检查英文句中的比较对象、单位和动词。
 
 ## 二　文献综述：给不同结论找一个诚实的比较轴
 
@@ -38,11 +38,11 @@
 
 > The two studies tested stability over different time scales and under different thermal conditions. Readings remained stable within a day in study A. In study B, they drifted over a week as the ambient temperature changed. The existing comparisons therefore leave open whether readings drift over a week at a fixed temperature.
 
-每项观察与各自的研究相连。这段没有把温度升格为漂移的原因，也保住了两项结果各自成立的条件。在正式稿中，将真实引文放回相应分句。若 B 根本未记录温度，第三句必须删去这个信息，最后的解释也随之调整。C06 第⑥项提供“按观点组织文献”的角度；技能补充是对齐比较条件；撤去一项资料检验解释是否仍成立，是本工具的反例。
+每项观察与各自的研究相连。这段没有把温度升格为漂移的原因，也保住了两项结果各自成立的条件。在正式稿中，将真实引文放回相应分句。若 B 根本未记录温度，第三句必须删去这个信息，最后的解释也随之调整。合读两项研究时，先对齐比较条件，再判断其中哪份记录支持解释原因的分句。
 
 ## 三　衔接与作者回应：哪一句可以原样留下
 
-**练习事实。** 检索工具分别给文档题名和正文打分；实验只改变题名的权重，两版使用完全相同的分词器。
+**模拟研究记录。** 检索工具分别给文档题名和正文打分；实验只改变题名的权重，两版使用完全相同的分词器。
 
 **原稿。** *Our search engine uses several scores. Moreover, the index contains titles. Therefore, we changed the weight. We used the same tokenizer for both versions.*
 
@@ -50,7 +50,7 @@
 
 > The search engine scores titles and document bodies separately. We changed only the weight assigned to the title score. We used the same tokenizer for both versions.
 
-首句引出两个成员，第二句选择其中一个，*the weight* 的所指变得明确。句间关系已成立，可以删掉两个连接词。最后一句原样保留。若换成 *a consistent lexical processing framework*，“同一个分词器”这个可核查的条件反而模糊。课堂来源是 C04 的类别到成员，术语一致性来自润色技能。
+首句引出两个成员，第二句选择其中一个，*the weight* 的所指变得明确。句间关系已成立，可以删掉两个连接词。最后一句原样保留。若换成 *a consistent lexical processing framework*，“同一个分词器”这个可核查的条件反而模糊。
 
 **同伴意见。** *Could you make it clearer which part of the ranking system changed? It might also help to call the new system more accurate.*
 
@@ -58,11 +58,11 @@
 
 > We now identify the title weight as the only ranking parameter that changed and state that the tokenizer was held fixed. We have kept the accuracy claim out of this paragraph because the comparison described here concerns the configuration. An accuracy claim would require evaluation results.
 
-回应指明实际改动，也说明另一项建议为什么需要更多证据。若另有准确率结果，应指向真实评测位置。C01 的互评与 C08 的力度笔记在这里共同起作用。
+回应指明实际改动，也说明另一项建议为什么需要更多证据。若另有准确率结果，应指向真实评测位置。
 
 ## 四　同一选题，给编辑和潜在导师两种不同的理由
 
-**练习设定。** 拟为计算成像研究者写一篇跨设备评测综述。作者读过两篇按算法家族组织的相关综述，尚未完成全面近邻检索。拟从数据划分、采集设备和失败报告三个方面开展比较。编辑接受综述提案；潜在导师研究跨设备评测。作者在练习中可确认的一项经验是整理过一份评测表。
+**通信情境。** 拟为计算成像研究者写一篇跨设备评测综述。作者读过两篇按算法家族组织的相关综述，尚未完成全面近邻检索。拟从数据划分、采集设备和失败报告三个方面开展比较。编辑接受综述提案；潜在导师研究跨设备评测。假设作者可核实的一项经验是整理过一份评测表。
 
 **给编辑的综述提案片段。**
 
@@ -82,10 +82,10 @@
 >
 > I am a doctoral student in image processing. While compiling a table of cross-instrument benchmarks, I found it difficult to tell which comparisons held the specimen constant. Your group’s work on cross-instrument evaluation prompted me to ask how you handle this distinction. Would you be available for a short conversation about whether this question might fit a visiting project?
 >
-> Best regards,  
+> Best regards,
 > [Name]
 
-编辑需要判断什么值得读者关注；导师需要判断能否就一个具体问题展开对话。真实使用时补上确实了解的项目细节、姓名与签名；真有附件才提简历。体裁区分来自 C09、C10，原创试验是固定事实、只更换收件人。
+编辑需要判断什么值得读者关注；导师需要判断能否就一个具体问题展开对话。真实使用时补上确实了解的项目细节、姓名与签名；真有附件才提简历。同一组事实用于不同收件人时，应分别回应对方需要作出的决定。
 
 ## 五　一封边界清楚的投稿信
 
@@ -99,16 +99,16 @@
 >
 > Readers evaluating particle pickers may find this comparison useful when deciding how to assess a scoring change. Our study measures particle recovery in one acquisition batch. The effect on reconstruction quality remains open.
 >
-> Sincerely,  
+> Sincerely,
 > [Corresponding author]
 
-**交作者确认的事项放在信外。** 核对真实题名、目标刊要求、关联稿件和必要声明以后再定稿。若目标刊要求说明 AI 使用，说明实际工具及用途；若研究方法中也用它分析数据，方法部分还要承担可复核的说明。课堂启发来自 C09 的编辑视角与 C10 的投稿信清单。
+**交作者确认的事项放在信外。** 核对真实题名、目标刊要求、关联稿件和必要声明以后再定稿。若目标刊要求说明 AI 使用，说明实际工具及用途；若研究方法中也用它分析数据，方法部分还要承担可复核的说明。
 
-[返回写作决策](writing-decisions.md) · [阅读包内课堂摘编](course-evidence.md)
+[写作决策](writing-decisions.md) · [按写作问题查阅](writing-principles.md)
 
 ## 六　从同一页证据写出首尾连贯的段落
 
-教学材料（三条均为虚构）。两个历史目录各有一份人工姓名表。词检索与字符检索使用同一组查询。两个目录中字符检索都召回更多表中姓名，同时各自给出更多错误匹配。没有计时、使用者评价或其他目录。唯一已提供的近邻报告 N 讨论现代标准化姓名表，未比较两种检索规则。下文中的 N 仅指这张模拟来源卡。
+**模拟材料。**两个历史目录各有一份人工姓名表。词检索与字符检索使用同一组查询。两个目录中字符检索都召回更多表中姓名，同时各自给出更多错误匹配。没有计时、使用者评价或其他目录。唯一已提供的近邻报告 N 讨论现代标准化姓名表，未比较两种检索规则。下文中的 N 仅指这张模拟来源卡。
 
 **Introduction**
 
