@@ -37,6 +37,26 @@
 
 **再多走一步。** *A service that handles both file types would need to compare the validators on its own mix of files.* 这句话提出使用者真正需要的比较。两组中位数无法算出服务的总节时。
 
+<a id="length"></a>
+
+## 先决定哪里收笔
+
+把每个拟写段落改成一个读者问题。若小标题换一个数据集名字就能复用，先将这些结果合写。回到 Results 末句，看看局部现象、误差来源和验证是否已经解释充分。
+
+- **一个使用决定。** 先按两段试写。第一段点出旧判断缺哪种信息、新方法让哪项选择成为可能。第二段用最难处理的一例区分两种读法，给出相应行动便停。没有指定格式时，单一用途的短方法稿通常收在约 200–300 词。多环节汇到一个输出，可以再用一段指出误差如何传到终点。局限紧跟受影响的结论。不要为测试集、重复验证、组件、指标和软件另开段。
+- **几个独立判断。** 从主要答案展开。写出原先同样说得通的解释、能使它们分开的预测和实际观察。再问换任务、对象或尺度后哪一项仍成立。若每段都排除一种误读或改变一个独立选择，尤其当论文在解释现象或提出理论时，可充分展开，不受短稿篇幅约束。缺少前作或验证资料时缩窄主张。
+- **最后倒读。** 遮住每段，补全“没有这一段，读者会把……误当作……”。只需一句例外就能防止的误解，保留该句，删去整段铺垫。核查压缩有没有把模拟与实测、独立检验与参与建模的资料、逐项表现与汇总评价混在一起。若最后两段给出同一个行动，合到第一次说清的地方。
+
+**检查压缩后的损失。** 读回各组最强的正反证据。删掉整段验证之后，能否用一个从句留下足以扭转推断的差异？模拟稿中模型总分提高，但同一来源的样本曾用于调参。*Scores rose from 72 to 81 on the development set. The revised model scored 65 at a new site.* 新地点若无旧模型对照，不能写成下降。若两组测量使用不同定义，分句写明或只作定性比较。
+
+**模拟短例。** 两个档案库、三类字体都验证了同一种检索法。旧版逐库讲处理步骤，再逐类列误差。若主要选择是“哪些记录要送人工复核”，可以这样收束。
+
+> The two catalogues agreed on most dates after transcription, allowing curators to concentrate on disputed entries. Agreement was less informative for entries copied from the same register.
+>
+> In one such series, both catalogues repeated a one-year error in the register. For these entries, checking a third transcription of that register would leave the error intact. An independently dated record would test the date itself.
+
+若另一项实验显示校订日期还改变了事件先后次序，且这一变化关系到论文的历史解释，就另起一段推演。没有独立日期证据时，撤回已知错一年的断言。
+
 ## 长讨论如何让段落彼此需要
 
 **先把相关证据放在一起。** 试写一句只有同时读过两组结果才写得出的判断。模拟资料中，两座车站增开闸口后排队都缩短了，但只有一站的乘客更早登车。*Queues shortened at both stations. Passengers boarded earlier only where the platform gate also opened earlier.* 这使读者看清改善局部指标与改变最终体验的距离。仅两站的对比不能证明开门时间是唯一原因。
