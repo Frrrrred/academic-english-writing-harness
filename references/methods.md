@@ -1,43 +1,48 @@
-# Methods | 从研究记录写出同行能追踪的技术过程
+# Methods · 从问题到可复核的做法
 
-若论文贡献是一套可执行的方法，读者读完这一节应能拿一个合适的新输入走一遍，在不同实现之间作出有依据的选择。若方法部分交代的是取材与解释，例如一项访谈研究，则沿材料的取得、选取和分析写到判断如何形成，只交代实际执行的步骤。技术稿若还包括实现与评估，可分别交代方法定义、实际实现与评估条件。取材型稿则追踪一份材料从取得到解释的过程。缺失且影响复核的细节留在稿外。
+把“提出了什么”“实际运行了什么”“如何评估”分开。读者要能拿一个输入走到输出，也要能从结果表中的一格反查它如何产生。若方法是取材、解释或综合，追踪一份材料怎样被选入、处理和用于判断。
 
-**写清动作还是记录。** 遇到缺项，先把原始记录的主语圈出来。日志说 *configuration not archived*，能写 *The archived configuration does not specify the stopping rule.* 若写 *We used no stopping rule*，就改变了实验事实。只有实验协议或作者笔记明确记载某项没有实施，才用 *We did not …*。若连证据状态都未说明，只交代已经确认的做法；缺项确实妨碍复现时在稿外给一个具体补件问题。
+## 从最容易做错的一步写起
 
-## 先写最容易复现错的一步
+**界定任务。** 谁在什么时点能看见哪些信息，目标是什么，最后交付什么？先说明约束，再引入能解除它的设计。一个方法有目的、结构后果和实测效果三类句子。*We grouped requests to reduce overhead* 需要设计理由，*Each group uses one header* 需要实现事实，*Grouping reduced peak memory* 需要内存测量。不要让 *thereby* 偷换三者。
 
-技术过程有输入和输出时，拿一个实际输入，写出它经历的第一步、改变状态的那一步、最后输出及其单位。回看源稿：若读者可能把推理阶段也写成更新参数，或把为估计而变换的数据当作最终输出，就在动作发生处交代“两份数据随后各去哪里”。重要对象尽早命名。把 *the resulting representation* 换成具体对象名，尤其当同一段同时有原图、掩膜和特征图。对已知操作，一句带出处的描述通常足够；把篇幅给同名实现也可能采取不同做法的分岔处。
+**跟一个对象走完全程。** 按读者理解所需顺序安排定义、状态、变换和输出，不必按开发时间写。分支处说明触发条件、替代动作和合流点。输入复制为两份时给两份命名，写明哪一份用于估计，哪一份形成交付物。图中省略而实现中存在的关键操作要在文中补齐。
 
-**怎样写设计理由。** 从一个具体约束进入选择，再说明选择造成的可检查后果。*To allow adjacent windows to share a boundary, we stored each boundary once and indexed it from both windows.* 这句话可以凭实现记录成立。若要进一步写 *reduced memory use*，说明是结构上可推出的存储项数，还是量过的峰值内存。采用 *was designed to*、*requires*、*we measured* 中与证据相符的动词。
+**随后写比较。** 读者应能重建基线、共享设置、每组例外、终点和汇总方式。若这几项散落在不同位置，先在共有协议里说明稳定部分，局部实验只重述会改变比较的条件。区分作者定义、引用的已有方法和实际使用的版本。
 
-## 根据读者所需的表示安排顺序
+**让读者能从结果中的一个数字倒走一次。** 写出原始单位、会改变入选集合的筛选、匹配或配对键、实际读出的量以及汇总口径。若原稿称 *matched by date*，问同日有多条记录时能否唯一配对。如果不能，交代真实的处理办法。未提供就在稿外指出缺少的配对依据，不自行替换分析。[两台记录器怎样对齐](manuscript-architecture.md#throughline)
 
-| 来稿中的技术难点 | 段落怎么展开 | 哪种写法会误导 |
+## 按难点选写法
+
+| 内容 | 段落里需要出现的推理 | 容易漏掉的条件 |
 |---|---|---|
-| 算法或优化 | 从要解的问题与可用信息起，按首次出现定义符号、索引和单位。用文字预告公式解决的局部问题，再说明一次迭代读取和更新什么。定理附近列出与该结论有关的前提。 | 把设计直觉写成保证；把训练目标或理论界写成测试结果。 |
-| 模型架构 | 先跟踪一个样本经过共享主干时表示怎样变化，再用同一个输入参照说明各变体分别读哪路输出、怎样合并、交给哪个头。 | 逐层抄图注；图中省略的操作在正文也丢失；不同变体实际有不同训练协议却共享一个含糊的 *same setup*。 |
-| 系统与数据库 | 沿一个请求或记录走实际执行路径，给出驻留状态、资源受限时触发的分支及恢复路径。在操作发生处解释实现取舍。 | 从模块名称清单推测执行次序；用端到端计时估算某一组件贡献。 |
-| 基准或测量研究 | 先界定测试单位、任务、参照和指标，再说明不同实现经过哪个共同接口；在实验设置中交代尺度、停止条件或异常计费。 | 将同一数据的多个裁块、迭代或重复计时写成更多独立样本。 |
-| 实证用户研究 | 从招募/选择单位进入任务与分配，说明谁在何时接触哪个条件、何为一个观测、如何汇总，记明预定与事后分析。 | 把完成者中的用时写成所有受试者的用时；仅凭事后解释推断操作机制。 |
+| 算法与优化 | 任务和参照式 → 旧式在哪一步受限 → 改了哪个量 → 一次迭代读写次序 → 输出 | 下标、量纲、初始化、停止规则，复杂度的变量、预处理、最坏或均摊口径。 |
+| 网络与学习系统 | 同一样本如何经过共享部分 → 各变体读取、融合和输出什么 → 损失与参数更新 → 推理 | 输入尺寸和表示、训练可见信息、推理实际可用信息、阈值来自哪里。 |
+| 系统与数据库 | 一个请求经过的状态和资源 → 何时触发分支 → 失败、超限或恢复后输出什么 | 工作负载、并发、预热、缓存状态、计时边界及计入的失败。 |
+| 基准或仪器 | 观测单位 → 共同接口与参照 → 同名量的实际计算 → 不确定度来源 | 样本、裁块、帧、种子、重复读数与独立重复之间的关系。 |
+| 干预、观察或访谈 | 谁被纳入和分配 → 何时接触何条件 → 怎样记录、转写、编码与分析 → 谁形成判断 | 分配与分析单位、流失、混杂、匿名及同意的确认范围，事前计划与事后探索。 |
 
-公式前后的英文各要解决一个问题。例如，*For each incoming packet, let d be its delay in milliseconds and m the estimate carried over from the previous packet. We update m only after reporting the current residual d − m, so the packet being scored cannot alter its own reference.* 这里的次序决定输出。若已有伪代码完整描述循环，正文讲初始化、顺序或例外为何影响解释，引用行号即可；若写复杂度，标明变量、最坏/均摊条件、是否计入预处理。记号的下标、转置、量纲和一次调用返回什么都应能回到定义。读者需要结构图时，先用一条路径引导看图；图与文字给的操作应可互相核对。
+### 让公式和伪代码各有作用
 
-## 将实验协议写在读者会查的地方
+先用一句话说公式解决哪个局部问题，紧邻定义各量。模拟例子中，包到达时先算残差，随后才更新参照。
 
-从独立单位写到划分和比较。说明同源样本如何分组、何时拟合变换、何处调参、何时才打开测试数据。选择参数的规则和实际取值分开，缺了后者就说明具体缺项。比较时点名被替换的部分以及确实共享的训练或资源预算；不同预算也可以报告，让读者知道比较回答了哪一个问题。说明重复的是人、任务、设备、种子还是回放，配对设计写明哪两项共用哪个单位。关于随机化、误差条、显卡版本、开源实现或注册方案的陈述只采用记录中能核实的内容。
+> To score each packet against the history available before it arrived, we computed its residual as rₜ = dₜ − mₜ₋₁, where dₜ is its delay in milliseconds and mₜ₋₁ is the previous delay estimate. We updated the estimate only after recording rₜ. The current packet therefore cannot change its own reference.
 
-共享设置可集中一次交代。后续小节用一句话指出相对基线改了什么；同一个名称在另一个任务中含义变化时，同时重申定义。系统评估尤其要说明预热/缓存状态、并发、计时范围、超时如何处理、固定的负载与变化的资源。将会改变读者复现选择的细节留正文，将完整配置、次要参数或推导放入实际存在的附录。对性能没有研究意义但会影响公平性的实现差异仍要交代。
+若给了伪代码，正文解释为什么这一次序重要。若未给出更新式或初始值且复现依赖它们，在稿外点名所缺。结论若依赖某不变量，在相应步骤给出为何保持，证明与经验表现分开。参见[理论论证](theory-and-interpretation.md)。
 
-## 同一份材料，方法段怎样改
+## 写出真实执行的协议
 
-**模拟研究记录。** 离线比较归档消息的两种检查方式。24 个文件，每个各运行两种方式；两者按文件中相同顺序、相同 16 条一组读取。旧版逐条检查；新版先算组内最小长度，若所有条目都至少 8 字节便跳过逐条长度检查，否则回到旧版的逐条检查。只计验证阶段，不计载入。记录含验证返回的错误 ID，不含峰值内存。这里比较的是两种实现的行为和验证耗时。
+- **来源与划分。** 从原始对象写到最终分析对象，给版本、纳排、缺失处理、重叠和计数。若同一对象可产生多个样本，指出在生成派生样本之前还是之后划分，哪些变换在哪组数据上拟合。记录不清时避免声称无信息泄漏。
+- **训练与选择。** 区分超参数选择规则、取值和确定时点。写明模型选择、早停、阈值、随机种子与重复层级中确有记录且影响解释的部分。指出测试数据何时参与。只有基线重复十次，不能把全部变体都写成十次。
+- **比较与分析。** 说明共享和不同预算，点名对照到底是哪一版。配对时交代配对键。写出从原始读数到每一项汇总的顺序，效应方向、分母、区间或检验对应什么单位。若有偏离预设、异常处理或替代参照，写在产生影响的步骤。
+- **缺记录。** 配置文件没有字段，不等于运行时未启用。正文先写确知方法。必要时在稿外问 *Which split determined the threshold used for Table 2?* 只有材料明确说明某步骤未实施才用 *We did not …*。不要为齐全而补写默认值、硬件、软件版本或伦理编号。
 
-**粗稿。** *We propose a fast group-based validation framework. Each file was processed, and its performance was evaluated against a baseline.*
+## 同一项实现怎样写成两个段落
 
-**改写。** *Both validators read the archived messages in file order, in groups of 16. The reference validator checked the length of each message individually. The group validator first computed the minimum length in a group. If the minimum was at least 8 bytes, all messages satisfied the length rule; otherwise, the validator checked the messages individually to identify the offending records.*
+模拟记录。24 个归档文件，每个文件按原序每 16 条一组。基线逐条核长度。新版取组内最小长度，达到 8 字节就跳过逐条判定，否则回退。记录错误 ID，仅计载入后的验证阶段。粗稿 *We propose a fast group-based validation framework and compare it with a baseline.* 没说读者究竟该实现什么。
 
-*We ran both validators on each of the 24 files and recorded their error IDs. We timed validation after loading each file, so the timing comparison covers the validation step and excludes file input.*
+> Both validators read the archived messages in file order, in groups of 16. The reference validator checked each message against an eight-byte minimum. The group validator first found the shortest message in each group. If that message was at least eight bytes long, the entire group met the length requirement. Otherwise, the validator checked individual messages to identify those that fell below the minimum.
+>
+> We ran both validators on each of the 24 files and compared the lists of error IDs file by file. We timed validation after loading each file, excluding file input from the comparison.
 
-第一段先让两种实现站在同一输入上，用阈值和回退动作代替 *group-based*。第二段说明哪两个观测配成一对，以计时边界限定后续性能动词。*after loading* 只有记录确实分开计时时才可写。想看同一例的结果段、改变条件的读法和校核办法，转到[Results](results.md)。六篇原文的对应落点见[期刊案例](journal-methods-results.md)。
-
-当同名指标可能有几种定义时，沿一条原始记录追踪实际实现的对象、分母及处理顺序。按组核对执行参数；省略一项通行步骤、改用替代参照或偏离默认值若会改变读者复做的结果，在相应步骤写清实际做法和触发条件。
+首段给出跳过检查的理由和回退动作。次段把比较对象和计时范围钉在实际协议上。读者还不能据此预言哪种输入更快。接读[同一记录的结果](results.md#validator)和[六篇期刊原文中的处理](journal-methods-results.md)。

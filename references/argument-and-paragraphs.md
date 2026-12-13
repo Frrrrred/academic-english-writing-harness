@@ -1,4 +1,6 @@
-# 论证与段落精修
+# 英文段落实改
+
+[摘要](#abstract) · [方法与条件](#method-finding-boundary) · [文献分歧](#synthesis) · [引言收束](#intro) · [连贯](#flow) · [省略](#parallel) · [讨论](#discussion) · [读者](#readers)
 
 以下示例给出改写所依据的具体事实。先确定原句会让读者作出什么判断，再选择能准确表达这一判断的英文句式。文中的假设数据和材料不构成实际研究结果。
 
@@ -16,7 +18,7 @@
 
 两个版本都留下高频这一条，因为删掉它，读者会以为 A 在整个测量范围内更好。同行版允许已知指标直接入句，跨学科版把系数换成“入射声中被吸收的比例”。原数据若只是经舍入的表值，应改为 *the reported means were the same to the precision shown*；若标为统计检验未检出差异，只能按检验结果表述。没有听感材料时，最后一句不用承诺改善房间体验。若题名已经提出频率依赖，摘要可以直接给回答；字数极紧时把两频带写入同一对照句，保住方向和条件。
 
-检查摘要的每一句是在交代背景、指出未知、给出回答、解释发现，还是说明其意义。只有承担不同作用的两句才值得分别保留。将一条主发现压成一句，再决定读者左边缺的是什么背景、右边可多走哪一步。高水平摘要也可以止于一个明确的窄回答。见 [摘要的读者与主张](writing-principles.md#abstract)与 [摘要版本的取舍](writing-principles.md#abstract-versions)。
+检查摘要的每一句是在交代背景、指出未知、给出回答、解释发现，还是说明其意义。只有承担不同作用的两句才值得分别保留。将一条主发现压成一句，再决定读者左边缺的是什么背景、右边可多走哪一步。高水平摘要也可以止于一个明确的窄回答。见 [摘要的读者与主张](title-abstract.md#abstract)与 [摘要版本的取舍](title-abstract.md#abstract-versions)。
 
 <a id="method-finding-boundary"></a>
 
@@ -38,7 +40,7 @@
 
 ### 摘要里同时出现两个数字，为什么值得并排？
 
-把两个量分别读成“谁、相对谁、在什么情境下、测得或算出了什么”。在微管运动的例子中，沿一根微管的运动与两根反平行微管的相对滑动参照物不同。作者是在用一项关系解释另一项观察；推到体内作用时，动词仍留有余地。[摘要的读者与主张](writing-principles.md#abstract)
+把两个量分别读成“谁、相对谁、在什么情境下、测得或算出了什么”。在微管运动的例子中，沿一根微管的运动与两根反平行微管的相对滑动参照物不同。作者是在用一项关系解释另一项观察；推到体内作用时，动词仍留有余地。[摘要的读者与主张](title-abstract.md#abstract)
 
 设两只夹爪沿两者的连线背向分开，相对固定机床各以 0.20 mm/s 平移。由几何关系可算出间距每秒增加 0.40 mm。若异地设备仅报告“间距以 0.40 mm/s 增加”，不宜将其写成“已验证两只夹爪各以 0.20 mm/s 运动”。一只夹爪静止而另一只移动，也能产生相同的间距变化。可写 *Each jaw moved away from the other along their common axis at 0.20 mm/s relative to the bed. The gap therefore widened at 0.40 mm/s. The second machine showed the same separation rate, although the motion of its individual jaws was not reported.* 后一句须以第二份记录的报告范围为依据。如果删掉其中一个数字后读者仍能理解主发现，优先留下最直接回答问题的一项；解释恰好依赖两者关系时则保留参照物。
 
@@ -48,11 +50,11 @@
 
 ### 一项发现改了读者的哪一个预期
 
-把“原本怎样解释、直接观察到什么、现在该怎样理解”分别写成三句。假设两份潮汐表副本出自同一印版，其中一份的高潮时间旁有手写更正。原句 *We found important differences between the copies.* 没说差异改了哪个认识。可写 *Copies printed from one plate would ordinarily be expected to show the same tide times. One of the two surviving copies bears a handwritten correction to the high-tide time. The plate identifies the printed time, but the corrected time can be recovered only by examining the annotated copy.* 句中保留 *one of the two*，手写者身份和实际阅读行为留待其他材料判断。如果只有一份副本，可直接说明印版与此份手写更正的差异，并删去跨副本比较。[摘要的读者与主张](writing-principles.md#abstract)
+把“原本怎样解释、直接观察到什么、现在该怎样理解”分别写成三句。假设两份潮汐表副本出自同一印版，其中一份的高潮时间旁有手写更正。原句 *We found important differences between the copies.* 没说差异改了哪个认识。可写 *Copies printed from one plate would ordinarily be expected to show the same tide times. One of the two surviving copies bears a handwritten correction to the high-tide time. The plate identifies the printed time, but the corrected time can be recovered only by examining the annotated copy.* 句中保留 *one of the two*，手写者身份和实际阅读行为留待其他材料判断。如果只有一份副本，可直接说明印版与此份手写更正的差异，并删去跨副本比较。[摘要的读者与主张](title-abstract.md#abstract)
 
-修改两个版本时，把新添和删去的承诺各查一遍。若早稿的强收敛性质在新摘要中被删，回读题名、摘要结尾和意义说明，检查它们是否仍许下同一保证。若一项大规模运行完成，但未给响应时间、目标时限、成本或资源比较，只写在哪个规模完成了什么。*The solver completed the million-variable case.* “实时”另需要对应工作负载的计时和时限，“更省资源”另需要相同任务的基准及资源度量。[摘要版本的取舍](writing-principles.md#abstract-versions)
+修改两个版本时，把新添和删去的承诺各查一遍。若早稿的强收敛性质在新摘要中被删，回读题名、摘要结尾和意义说明，检查它们是否仍许下同一保证。若一项大规模运行完成，但未给响应时间、目标时限、成本或资源比较，只写在哪个规模完成了什么。*The solver completed the million-variable case.* “实时”另需要对应工作负载的计时和时限，“更省资源”另需要相同任务的基准及资源度量。[摘要版本的取舍](title-abstract.md#abstract-versions)
 
-方法家族容易把设计理由、理论性质和实测收益挤成一句。以下假设例中，基础索引存整词，变体存词片以处理拼写变动。可写 *The base index stores whole words. Its variant stores word fragments to accommodate spelling changes. In the two annotated registers, the fragment index recovered more spelling variants than the whole-word index did, at the cost of more false matches.* 第一句交代基础，第二句说明改动和意图，第三句只承诺实际比较。若要同时写理论和观测，先逐句找依据，例如 *For a dictionary of n entries, the proof gives an upper bound of n comparisons per query. No tested query exceeded that bound. In our timing tests, the fragment index was faster than the whole-word index only on short queries.* 证明、数值相符、特定条件下观察，各自有主语和动词。没有计时或对照，就删去加速判断。[摘要版本的取舍](writing-principles.md#abstract-versions)
+方法家族容易把设计理由、理论性质和实测收益挤成一句。以下假设例中，基础索引存整词，变体存词片以处理拼写变动。可写 *The base index stores whole words. Its variant stores word fragments to accommodate spelling changes. In the two annotated registers, the fragment index recovered more spelling variants than the whole-word index did, at the cost of more false matches.* 第一句交代基础，第二句说明改动和意图，第三句只承诺实际比较。若要同时写理论和观测，先逐句找依据，例如 *For a dictionary of n entries, the proof gives an upper bound of n comparisons per query. No tested query exceeded that bound. In our timing tests, the fragment index was faster than the whole-word index only on short queries.* 证明、数值相符、特定条件下观察，各自有主语和动词。没有计时或对照，就删去加速判断。[摘要版本的取舍](title-abstract.md#abstract-versions)
 
 <a id="synthesis"></a>
 
@@ -72,7 +74,7 @@
 
 **真的有分歧时保留锋芒。** 若 A、B 对同一份乐谱同一记号分别释作渐强和重音，就在首句指出争的是这个符号的读法，分别呈现各自依据，再告知读者什么材料可以裁决。不要因为两者同属“音乐表现”就取消分歧，也别把档案缺卷写成双方都支持某一方。重读小节标题，若换成任一作者姓名仍可原样容纳全段，通常还缺自己的比较问题。
 
-**决定何时选文献。** 引言只用它铺路时，择能表明“记号何时改变”与“演奏者如何读取”有别的那一对。以此为主题的综述则要处理反例、重要缺口和入选材料边界。如果近邻综述已分清版次，本稿可问还有哪类证据连接文字与实践。若仍说不出合读这些研究多知道什么，应重选范围。参见 [论文问题与证据](writing-principles.md#argument)与 [文体选择与编辑提案](writing-principles.md#genres)。
+**决定何时选文献。** 引言只用它铺路时，择能表明“记号何时改变”与“演奏者如何读取”有别的那一对。以此为主题的综述则要处理反例、重要缺口和入选材料边界。如果近邻综述已分清版次，本稿可问还有哪类证据连接文字与实践。若仍说不出合读这些研究多知道什么，应重选范围。参见 [论文问题与证据](introduction.md#argument)与 [文体选择与编辑提案](section-playbooks.md#genres)。
 
 <a id="intro"></a>
 
@@ -93,7 +95,7 @@
 |某种普遍判断在一个边界旁变得可疑|先写清它为何通常合理，明确作者改变了哪项条件，再引出命题、材料或反例。|文章若意在给既有解释增加独立证据，无需宣称既有工作失败。|
 |读者对问题本身就有分歧|从可区分的两种答案开始说明各自代价；先交代判别标准，晚些揭示作者选择。|若已有决定性反证，直接给其位置和意义，两边篇幅可以不等。|
 
-引言末段的预告用能兑现的动词。*We identify* 后应找得到识别出的对象和依据；*we ask whether* 后应有能区分答案的材料；*we argue* 后应有推理和作者愿意面对的异议。给方法下定义用得上时可以先定义。把能成立的判断提前，同时保留读者需要的术语定义。见 [引言的问题与定位](writing-principles.md#introduction)、[引言的开场与收束](writing-principles.md#openings)及[逐版比较](version-comparisons.md)。
+引言末段的预告用能兑现的动词。*We identify* 后应找得到识别出的对象和依据；*we ask whether* 后应有能区分答案的材料；*we argue* 后应有推理和作者愿意面对的异议。给方法下定义用得上时可以先定义。把能成立的判断提前，同时保留读者需要的术语定义。见 [引言的问题与定位](introduction.md#introduction)、[引言的开场与收束](introduction.md#openings)及[逐版比较](version-comparisons.md)。
 
 <a id="flow"></a>
 
@@ -119,7 +121,7 @@
 
 **何时一句说透，何时分句。** 假设安装记录显示两传感器全程各占一处。若段尾原写 *Differences between the traces may relate to the sensors, which could differ in response, or the sites, and it is important that these influences cannot be distinguished in this case*, 可以保留承担推理的长句，把判断独立出来：*Because each sensor remained at one site, any difference between the traces could reflect the site, the sensor, or both. This recording cannot separate the two contributions.* 第二句刻意短，给推理一个落点。反过来，把两个位置、同一口钟、同一时段拆成三条互不相接的短句反会使比较变难。需要交代若干前提时可以用长句，独立判断往往适合用短句。
 
-**作者、时态和语态。** *We placed the sensors …* 让读者知道谁选择了位置；*The bell was recorded …* 在上一句已经以钟为主题时可以更顺。*The traces differed …* 回述这次观察；*Figure 2 shows …* 指向读者眼前图像。三者可以同段出现。删去作者主语若使取样、解释或判断变得无人负责，就把主语放回来。参见[句内限定与段落衔接](writing-principles.md#cohesion)、[引言的问题与定位](writing-principles.md#introduction)与 [论文问题与证据](writing-principles.md#argument)。
+**作者、时态和语态。** *We placed the sensors …* 让读者知道谁选择了位置；*The bell was recorded …* 在上一句已经以钟为主题时可以更顺。*The traces differed …* 回述这次观察；*Figure 2 shows …* 指向读者眼前图像。三者可以同段出现。删去作者主语若使取样、解释或判断变得无人负责，就把主语放回来。参见[句内限定与段落衔接](writing-principles.md#cohesion)、[引言的问题与定位](introduction.md#introduction)与 [论文问题与证据](introduction.md#argument)。
 
 ### 限定词落在哪个名词上？
 
@@ -133,7 +135,7 @@
 
 读者能否为第二个分句补出同一谓语、单位与比较对象？假设两种纸张相对各自未处理对照的吸收量分别多了 8 mL 和 6 mL。可写 *Compared with their respective untreated controls, the cotton sheet absorbed 8 mL more and the linen sheet 6 mL more.* 如果给出的其实是棉纸相对未处理棉纸多吸收 8 mL，亚麻纸相对上次湿度试验多吸收 6 mL，重复 *absorbed* 也补不回基准。可写 *The cotton sheet absorbed 8 mL more than untreated cotton. The linen sheet absorbed 6 mL more than it had in the previous humidity trial.* 若第二个数的基准不详，先给它留出待核位置。[句内限定与段落衔接](writing-principles.md#cohesion)
 
-两部件并列时先选共同问题。*One branch handles the trace and the other is for evaluation* 一边交代输入，一边交代用途。若两支分别编码声压记录和采样位置，可写 *One branch encodes the pressure trace and the other encodes the sampling location.* 若第二支实际负责评分，保留不对称关系并交代先后：*The first branch encodes the trace. A separate module scores the resulting representation.* [摘要版本的取舍](writing-principles.md#abstract-versions)
+两部件并列时先选共同问题。*One branch handles the trace and the other is for evaluation* 一边交代输入，一边交代用途。若两支分别编码声压记录和采样位置，可写 *One branch encodes the pressure trace and the other encodes the sampling location.* 若第二支实际负责评分，保留不对称关系并交代先后：*The first branch encodes the trace. A separate module scores the resulting representation.* [摘要版本的取舍](title-abstract.md#abstract-versions)
 
 一段连续用 *We found that…* 起笔，先圈实义主语再决定合并或换主语。假设同批探头都有漂移，只有两支复校后仍有。可以把三句 *We found drift. We found that recalibration helped. We found drift in two probes after recalibration.* 改成 *All probes drifted before recalibration. Afterwards, drift persisted in only two.* 新句补出的“所有”只在逐支记录支持时成立。若段落本来逐项对照相同实验条件，保留重复句式反而方便读者比较。[作者责任与同行反馈](writing-principles.md#revision)
 
@@ -151,13 +153,13 @@
 
 前两句可肯定陈述，第三句准确指出哪项缺失挡住了传播方向的判断。若作者另有同期书信，须先查书信里是否能识别同一词尾，再决定能否改变这段；换成 *probably spread* 仍会让读者以为方向已有独立支持。若早期卷带仍存但**论文没给**检查结果，应改成 *The dates reported here do not establish when the form first appeared in B.* 若确有逐盘检索及其范围，才可写在检索的材料内未发现该形式。叙述主体的变化会改变句子需要的证据。
 
-**让局限做实际工作。** 主张改变时重读同一段落的例外。某条件下的反例若足以推翻原来的全称句，把条件写进主句；它若只限制原因解释，仍然可以肯定报告现象。讨论的后半段可写一项有辨别力的下一问，例如 *An independently dated transcript from B would provide an earlier record of the suffix there if it predated the earliest surviving recording from B and preserved the same ending.* 这项新证据仍不会自动确定传播方向。可以收在这个判断上，不必以空泛的全领域应用收尾。见 [讨论与竞争解释](writing-principles.md#discussion)、[摘要的读者与主张](writing-principles.md#abstract)及 [论文问题与证据](writing-principles.md#argument)。
+**让局限做实际工作。** 主张改变时重读同一段落的例外。某条件下的反例若足以推翻原来的全称句，把条件写进主句；它若只限制原因解释，仍然可以肯定报告现象。讨论的后半段可写一项有辨别力的下一问，例如 *An independently dated transcript from B would provide an earlier record of the suffix there if it predated the earliest surviving recording from B and preserved the same ending.* 这项新证据仍不会自动确定传播方向。可以收在这个判断上，不必以空泛的全领域应用收尾。见 [讨论与竞争解释](discussion.md#discussion)、[摘要的读者与主张](title-abstract.md#abstract)及 [论文问题与证据](introduction.md#argument)。
 
 ### 让讨论的后一段接得上前一段
 
 在纸上写下每段最后一次改变读者判断的那句话，再删去“此外”“有趣的是”。如果余下的段落可以任意换序，通常还未说明为什么要接着读。一篇讨论可以按照以下推理次序展开：先把两种来源的证据放回各自层次，再指出通行解释遇到的困难；用另一项比较削弱一个竞争解释，同时保留它的近邻；解释为什么换对象，最后才讨论共享哪些条件时可能外推。原稿中若只有前两种材料，就应让讨论在证据能达到的位置收束。
 
-以上面的方言例为例，第一段交代最早见证，下一段可以用 *Could the gap in the recordings account for the apparent sequence?* 开头；此时读者知道 *sequence* 指哪两个有日期的记录。若这一段已经说明早期卷带缺失，结尾无需再列一句“样本量有限”。反之，若另一处档案保存了同一时代的独立见证，下一段要处理新增见证是否改变原判断。按论证需要接段比套用固定的“局限—未来—宏大意义”更省篇幅。[讨论与竞争解释](writing-principles.md#discussion)
+以上面的方言例为例，第一段交代最早见证，下一段可以用 *Could the gap in the recordings account for the apparent sequence?* 开头；此时读者知道 *sequence* 指哪两个有日期的记录。若这一段已经说明早期卷带缺失，结尾无需再列一句“样本量有限”。反之，若另一处档案保存了同一时代的独立见证，下一段要处理新增见证是否改变原判断。按论证需要接段比套用固定的“局限—未来—宏大意义”更省篇幅。[讨论与竞争解释](discussion.md#discussion)
 
 <a id="readers"></a>
 
@@ -178,4 +180,4 @@
 
 **写给专业同行时压缩什么？** 已知修补先后关系用来定年的读者，可省去为何要看接缝的解释，把能区分“连续笔画”与“两段相似笔画”的证据放在前面。写给编辑的投稿信，则应指出这项判断对哪些正在使用手稿的人有意义，并说清何以契合该刊读者。拟综述时，必须有多来源材料才能判断这类定年法在什么情况下可靠。只有这一件手稿，写成聚焦个案仍然成立。
 
-相关指南见[摘要的读者与主张](writing-principles.md#abstract)和[文体选择与编辑提案](writing-principles.md#genres)。
+相关指南见[摘要的读者与主张](title-abstract.md#abstract)和[文体选择与编辑提案](section-playbooks.md#genres)。
