@@ -33,7 +33,7 @@ description: Draft, translate, edit and review academic papers in English from e
 
 ## 交稿前按任务复读
 
-- **整稿**只读题名、摘要首尾、引言末句和讨论结尾。多项研究并列时，让题名的主语和谓语覆盖共同问题。若只有一项支持主句，按[题名与证据](references/title-abstract.md#coverage)重选重点。检查关键动作和改变选择的例外。
+- **整稿**连读题名、摘要、引言末段和讨论结尾。题名点出独特操作或发现。并列研究写共同问题，主比较带演示则让[决定用途的证据](references/title-abstract.md#coverage)领题。摘要只留支持选择的一组主对照，以及能改变答案的独立发现或反例。若稿约允许且已有结果，引言末段用一句最有辨识度的发现回应开头。讨论用最短的充分论证收束。
 
 - **综合文献**时，若连续两句以作者或研究编号为主语，试把共同问题或关键区别提到段首。除非在交代思想史，优先让读者先看见关系。末句问的事必须确由本稿设计回答。
 - **只润色**时，先选出可原样保留的好句。比喻或对照只要贴合材料就保留其措辞，随后用具体证据界定。若要改掉作者声音，先指出原话引起的实质误读。
@@ -41,4 +41,3 @@ description: Draft, translate, edit and review academic papers in English from e
 - **只读英文清稿。** 遮住笔记和改稿理由，按字面复述题名和结句。指标名称少一词会改变计算结果吗？拆开[否定与并列](references/writing-principles.md#scope)，检查主谓、搭配和否定范围。分清“无法判断是否发生”和“确认没有发生”，必要时分写。
 
 **按需看实例**　[版本比较](references/version-comparisons.md) · [段落实改](references/argument-and-paragraphs.md) · [反例](references/from-material-to-argument.md) · [计算机期刊](references/journal-methods-results.md) · [冷冻电镜及通信](references/worked-examples.md) · [整稿与更正](references/manuscript-examples.md) · [调用示例](README.md)
-

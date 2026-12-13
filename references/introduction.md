@@ -60,7 +60,7 @@
 
 **用最近的对照说明为什么要这样做。** *Both approaches locate duplicate entries. Only the second records which field triggered each match, allowing an editor to audit a disputed merge.* 只有两种输出都核实时才用 *only*。把一个关键技术动作和它带来的研究能力写在相邻两句。若前作只能定位相关对象，不能据此说它尝试解释原因却失败。
 
-结尾按文体给主张或设计。研究已有确定答案且稿约容许预告时，别让末段全部变成 *we asked, we tested, we compared*。至少选一个值得读者继续核对的发现，保留成立条件。探索性观察不倒写为预设。依次对到[结果与讨论](discussion.md#threads)，查漏答的半句。
+**把末段单独交给读者。** 若读者只能复述计划，遮住 *we asked, we tested, we compared*，用开头的对象接一个已知答案。例如 *We tested whether registration improved alignment* 可接 *Registration reduced the offset at the centre of each image, but the corners remained displaced.* 末句给读者一个回到结果图核对的区别，无须重报整段摘要。多问并列时优先回答决定研究用途的一问。稿约要求止于目的或结果尚未取得时，说明设计能分辨什么。探索性发现不倒写为假设。依次对到[结果与讨论](discussion.md#threads)，查漏答的半句。
 
 <a id="intro-route"></a>
 
